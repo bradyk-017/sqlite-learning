@@ -1,0 +1,14 @@
+# Databases created while running a lesson
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# C++ build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+.DS_Store
